@@ -58,6 +58,12 @@
 pip install -r requirements.txt
 ```
 
+或使用 [uv](https://github.com/astral-sh/uv)（更快的替代方案）：
+
+```bash
+uv pip install -r requirements.txt
+```
+
 ## 快速开始
 
 ### 1. CRC 示例

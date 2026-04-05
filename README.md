@@ -75,6 +75,12 @@ Install dependencies with:
 pip install -r requirements.txt
 ```
 
+Or use [uv](https://github.com/astral-sh/uv) (faster alternative):
+
+```bash
+uv pip install -r requirements.txt
+```
+
 ## Quick Start
 
 ### 1. CRC example
