@@ -240,7 +240,7 @@ def lclPolarDecode(inp, F, L, iIL, crcLen, padCRC, rnti, qPC):
         # For best path:
         sc, sttStr, arrayPtrLLR, arrayPtrC = getArrayPtrC(sttStr, arrayPtrLLR, arrayPtrC, mplus1, pathIdx)
         if crcLen > 0:
-            canCW = sttStr['savedCWs'][:, sc - 1]  # N, with frozen bits
+            canCW = sttStr['savedCWs'][:, sc]  # N, with frozen bits
             canMsg = canCW[F == 0]         # K bits only (with nPC)
             # Deinterleave: reverse the interleaving
             temp = canMsg.copy()
@@ -285,7 +285,7 @@ def lclPolarDecode(inp, F, L, iIL, crcLen, padCRC, rnti, qPC):
 
     # Get decoded bits
     sc, sttStr, arrayPtrLLR, arrayPtrC = getArrayPtrC(sttStr, arrayPtrLLR, arrayPtrC, mplus1, pathIdx1)
-    decCW = sttStr['savedCWs'][:, sc - 1]      # N, with frozen bits
+    decCW = sttStr['savedCWs'][:, sc]      # N, with frozen bits
     dec = decCW[F == 0]                        # K, info + nPC bits only
     # Deinterleave: reverse the interleaving
     temp = dec.copy()
